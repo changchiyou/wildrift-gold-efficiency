@@ -7,10 +7,6 @@ description: ワイルドリフト 7.3g ゴールド効率
 image: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/716c53f3b5694852fae630a0c56a35935a95d7b1-1920x1080.jpg?accountingTag=WR?w=1200&h=630&fm=webp&fit=crop&crop=center
 
 permalink: /ja-JP/7.3g/
-redirect_from:
-    - /
-    - /ja-JP/
-latest_version: true
 
 lang: ja-JP
 
