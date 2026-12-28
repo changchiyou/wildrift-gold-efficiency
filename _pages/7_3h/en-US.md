@@ -7,10 +7,6 @@ description: Wild Rift Gold Efficiency of 7.3h
 image: https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c89669cf903704d151da942a717b3a21008ca0a-1920x1080.jpg?accountingTag=WR?w=1200&h=630&fm=webp&fit=crop&crop=center
 
 permalink: /en-US/7.3h/
-redirect_from:
-    - /
-    - /en-US/
-latest_version: true
 
 lang: en-US
 
